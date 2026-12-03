@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="MediGuard AI Terms & Conditions and Medical Disclaimer.">
+    <title>Terms &amp; Conditions | MediGuard AI</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="./logo.png">
+    <link rel="apple-touch-icon" href="./logo.png">
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #202b34;
+        --muted: #64717a;
+        --line: #e4e6e3;
+        --paper: #fff;
+        --page: #f8f8f6;
+        --blue: #244f70;
+        --warning: #8a3830;
+        --heading: #172633;
+        --copy: #4b5861;
+        --strong: #2a3943;
+        --link-copy: #394b58;
+        --soft-line: #edf0ed;
+        --surface-hover: #f4f6f5;
+        --notice-bg: #fffaf8;
+        --notice-border: #e8d5d0;
+        --notice-accent: #a34a3d;
+        --notice-heading: #8a3830;
+        --notice-copy: #534846;
+        --notice-strong: #613a35;
+        font-family: "Segoe UI", Arial, sans-serif;
+        scroll-behavior: smooth;
+        scroll-padding-top: 28px;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--ink);
+        font-size: 15px;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: var(--blue); }
+      .site-header {
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        width: min(100% - 48px, 1040px);
+        min-height: 92px;
+        margin: 0 auto;
+      }
+      .logo {
+        display: block;
+        width: 72px;
+        height: 72px;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+      .brand-name {
+        display: block;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -.025em;
+        line-height: 1.35;
+      }
+      .brand-label {
+        display: block;
+        margin-top: 3px;
+        color: var(--muted);
+        font-size: 11px;
+        letter-spacing: .09em;
+        text-transform: uppercase;
+      }
+      .theme-toggle {
+        display: grid;
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: var(--paper);
+        color: var(--ink);
+        cursor: pointer;
+        transition: background-color .18s, border-color .18s, color .18s;
+      }
+      .theme-toggle:hover { background: var(--surface-hover); }
+      .theme-toggle:focus-visible { outline: 3px solid rgb(36 79 112 / 28%); outline-offset: 3px; }
+      .theme-toggle svg[hidden] { display: none; }
+      .site-nav {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-left: auto;
+      }
+      .site-nav a {
+        color: var(--muted);
+        font-size: 12px;
+        text-decoration: none;
+      }
+      .site-nav a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+      .site-nav a[aria-current="page"] { color: var(--ink); font-weight: 700; }
+      main {
+        width: min(100% - 48px, 850px);
+        margin: 0 auto;
+        padding: 66px 0 90px;
+      }
+      .kicker {
+        margin: 0 0 12px;
+        color: var(--blue);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+      }
+      h1, h2, h3 { color: var(--heading); }
+      h1 {
+        max-width: 760px;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(38px, 6vw, 56px);
+        font-weight: 400;
+        letter-spacing: -.04em;
+        line-height: 1.13;
+      }
+      .intro {
+        max-width: 690px;
+        margin: 20px 0 32px;
+        color: var(--copy);
+        font-size: 16px;
+        line-height: 1.8;
+      }
+      .notice {
+        margin: 0 0 38px;
+        padding: 20px 22px;
+        border: 1px solid var(--notice-border);
+        border-left: 4px solid var(--notice-accent);
+        background: var(--notice-bg);
+      }
+      .notice h2 {
+        margin: 0 0 8px;
+        color: var(--notice-heading);
+        font-size: 14px;
+        font-weight: 750;
+        letter-spacing: .025em;
+        text-transform: uppercase;
+      }
+      .notice p {
+        margin: 0;
+        color: var(--notice-copy);
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .notice p + p { margin-top: 10px; }
+      .notice strong { color: var(--notice-strong); }
+      .contents {
+        margin: 0 0 56px;
+        padding: 22px 24px 24px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .contents h2 {
+        margin: 0 0 14px;
+        font-size: 12px;
+        font-weight: 750;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+      .contents-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 34px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .contents-list li { border-top: 1px solid var(--soft-line); }
+      .contents-list a {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+        padding: 8px 0;
+        color: var(--link-copy);
+        font-size: 12px;
+        line-height: 1.5;
+        text-decoration: none;
+      }
+      .contents-list a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+      .contents-list a span {
+        flex: 0 0 15px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 700;
+      }
+      .terms-heading {
+        margin: 0 0 10px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 29px;
+        font-weight: 400;
+        letter-spacing: -.025em;
+      }
+      .terms-subtitle { margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+      .term {
+        padding: 23px 0 25px;
+        border-top: 1px solid var(--line);
+        scroll-margin-top: 24px;
+      }
+      .term h3 {
+        margin: 0 0 9px;
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: -.015em;
+        line-height: 1.45;
+      }
+      .term-letter { margin-right: 7px; color: var(--blue); }
+      .term p {
+        margin: 0;
+        color: var(--copy);
+        font-size: 13px;
+        line-height: 1.85;
+      }
+      .term p + p { margin-top: 10px; }
+      .term strong { color: var(--strong); }
+      .term .warning-copy { color: var(--warning); font-weight: 750; }
+      .emergency-intro { margin-top: 12px !important; }
+      .emergency-picker { max-width: 430px; margin-top: 16px; }
+      .emergency-picker label {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--heading);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .emergency-picker select {
+        width: 100%;
+        min-height: 43px;
+        padding: 8px 36px 8px 11px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: var(--paper);
+        color: var(--ink);
+        font: inherit;
+        font-size: 13px;
+      }
+      .emergency-picker select:focus-visible {
+        outline: 3px solid rgb(36 79 112 / 22%);
+        outline-offset: 2px;
+        border-color: var(--blue);
+      }
+      .emergency-result {
+        max-width: 430px;
+        margin-top: 12px;
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .emergency-result[hidden] { display: none; }
+      .emergency-result h4 { margin: 0 0 8px; color: var(--heading); font-size: 13px; }
+      .emergency-result ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px; margin: 0; padding: 0; list-style: none; }
+      .emergency-result li { color: var(--copy); font-size: 12px; }
+      .emergency-result li strong { color: var(--strong); }
+      .site-footer {
+        border-top: 1px solid var(--line);
+        background: var(--paper);
+      }
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        width: min(100% - 48px, 850px);
+        margin: 0 auto;
+        padding: 20px 0 24px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .footer-inner strong { color: var(--heading); font-weight: 650; }
+
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --ink: #e4e9ec;
+        --muted: #a5b1b8;
+        --line: #303438;
+        --paper: #000;
+        --page: #000;
+        --blue: #9bbfdb;
+        --warning: #f2a59a;
+        --heading: #edf1f2;
+        --copy: #c1cbd0;
+        --strong: #e4ebee;
+        --link-copy: #d0dbe0;
+        --soft-line: #24282b;
+        --surface-hover: #151719;
+        --notice-bg: #000;
+        --notice-border: #40302e;
+        --notice-accent: #da887b;
+        --notice-heading: #ffb4a9;
+        --notice-copy: #e3c9c4;
+        --notice-strong: #ffe1db;
+      }
+
+      @media (max-width: 600px) {
+        .header-inner, .footer-inner { width: calc(100% - 32px); }
+        .header-inner { min-height: 78px; gap: 12px; }
+        .logo { width: 58px; height: 58px; border-radius: 10px; }
+        .brand-name { font-size: 15px; }
+        .brand-label { font-size: 9px; }
+        .site-nav { gap: 10px; }
+        .site-nav a { font-size: 11px; }
+        main { width: calc(100% - 36px); padding: 45px 0 60px; }
+        .intro { font-size: 15px; }
+        .notice { padding: 16px; }
+        .contents { padding: 18px; margin-bottom: 42px; }
+        .contents-list { grid-template-columns: 1fr; }
+        .terms-heading { font-size: 26px; }
+        .term { padding: 19px 0 21px; }
+        .emergency-result ul { grid-template-columns: 1fr; }
+        .footer-inner { flex-direction: column; gap: 4px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        :root { scroll-behavior: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <img class="logo" src="./logo.png" alt="MediGuard AI logo">
+        <div>
+          <span class="brand-name">MediGuard AI</span>
+          <span class="brand-label">Terms of use</span>
+        </div>
+        <nav class="site-nav" aria-label="Legal pages">
+          <a href="./Terms.html" aria-current="page">Terms</a>
+          <a href="./Privacy.html">Privacy</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true" title="Switch to light theme">
+          <svg id="moon-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>
+          </svg>
+          <svg id="sun-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <p class="kicker">MediGuard AI · Legal information</p>
+      <h1>Terms &amp; Conditions and Medical Disclaimer</h1>
+      <p class="intro">Please read these terms carefully before using MediGuard AI. They explain the intended use of the application, important medical limitations, and the conditions that apply to its use.</p>
+
+      <section class="notice" aria-labelledby="notice-title">
+        <h2 id="notice-title">Critical notice &amp; medical disclaimer</h2>
+        <p><strong>PLEASE READ THESE TERMS AND CONDITIONS (&ldquo;TERMS&rdquo;) CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING MEDIGUARD AI.</strong></p>
+        <p>By installing, accessing, or using <strong>MediGuard AI</strong> (&ldquo;Application&rdquo;, &ldquo;App&rdquo;, &ldquo;Service&rdquo;), you agree to be bound by every provision of these Terms. If you do not agree to these Terms in their entirety without modification, <strong>you must stop using the application and uninstall all copies immediately.</strong></p>
+        <p><strong>Informational use only:</strong> MediGuard AI retrieves public drug labeling data sourced from the U.S. Food and Drug Administration (openFDA) strictly for educational reference. <strong>Not a medical device:</strong> MediGuard AI is not a medical device, diagnostic tool, or substitute for professional medical advice, diagnosis, or treatment. <strong>Medical emergencies:</strong> Do not use this app for medical emergencies. Contact your local emergency service immediately. Emergency contact numbers provided by the app are listed in Section E below.</p>
+      </section>
+
+      <nav class="contents" aria-labelledby="contents-title">
+        <h2 id="contents-title">Contents</h2>
+        <ul class="contents-list">
+          <li><a href="#a-acceptable-use"><span>A.</span> Acceptable Use &amp; User Liability</a></li>
+          <li><a href="#b-availability"><span>B.</span> Availability &amp; Termination Rights</a></li>
+          <li><a href="#c-compliance"><span>C.</span> Compliance &amp; International Access Restrictions</a></li>
+          <li><a href="#d-content"><span>D.</span> Content Subject Matter &amp; Sensitive Terminology</a></li>
+          <li><a href="#e-emergency"><span>E.</span> Emergency Situations — Absolute Prohibition</a></li>
+          <li><a href="#f-agreement"><span>F.</span> Entire Agreement &amp; Severability</a></li>
+          <li><a href="#g-governing-law"><span>G.</span> Governing Law &amp; Exclusive Jurisdiction</a></li>
+          <li><a href="#h-indemnification"><span>H.</span> Indemnification Obligations</a></li>
+          <li><a href="#i-accuracy"><span>I.</span> Information Accuracy &amp; Non-Endorsement</a></li>
+          <li><a href="#l-liability"><span>L.</span> Limitation of Liability &amp; Exclusion of Damages</a></li>
+          <li><a href="#m-medical"><span>M.</span> Medical Advice Disclaimer — Zero Medical Liability</a></li>
+          <li><a href="#p-privacy"><span>P.</span> Privacy Policy Supremacy &amp; Local Data Storage</a></li>
+          <li><a href="#s-survival"><span>S.</span> Survival of Strict Provisions</a></li>
+          <li><a href="#w-warranty"><span>W.</span> Warranty Disclaimer (&ldquo;AS IS&rdquo;)</a></li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="terms-title">
+        <h2 class="terms-heading" id="terms-title">1. Terms &amp; Conditions</h2>
+        <p class="terms-subtitle">The following terms apply to your access to and use of MediGuard AI.</p>
+
+        <article class="term" id="a-acceptable-use">
+          <h3><span class="term-letter">A.</span> Acceptable Use &amp; User Liability</h3>
+          <p>You are solely and fully responsible for your own actions and all consequences arising from your use of MediGuard AI. You shall not use this Application for any illegal, unlawful, unauthorized, or malicious purposes, nor for conducting, facilitating, or attempting any criminal activities. You agree to defend and hold harmless the creators from any legal liabilities, criminal charges, or civil penalties arising from your misuse or illegal activities conducted in connection with this Application.</p>
+        </article>
+
+        <article class="term" id="b-availability">
+          <h3><span class="term-letter">B.</span> Availability &amp; Termination Rights</h3>
+          <p>The creators and developers of MediGuard AI reserve the absolute, unrestricted right to modify, suspend, temporarily or permanently discontinue, restrict, or terminate your access to the Application (or any part thereof) at any time, for any reason or no reason, with or without prior notice, at their sole discretion. You expressly agree that the creators of MediGuard AI shall bear zero liability to you or any third party for any modification, suspension, or termination of your access.</p>
+        </article>
+
+        <article class="term" id="c-compliance">
+          <h3><span class="term-letter">C.</span> Compliance &amp; International Access Restrictions</h3>
+          <p>MediGuard AI retrieves public drug labeling data sourced from the <strong>U.S. Food and Drug Administration (openFDA)</strong> for informational reference. The Application provides localized emergency contact information for the countries listed in Section E. This emergency-contact coverage does not mean that MediGuard AI or its content is approved, authorized, or endorsed by regulators in those countries, or that use of the Application is lawful in every jurisdiction. If you access or use this Application, particularly from outside <strong>India</strong>, you do so on your own initiative and are responsible for complying with all applicable local laws.</p>
+        </article>
+
+        <article class="term" id="d-content">
+          <h3><span class="term-letter">D.</span> Content Subject Matter &amp; Sensitive Terminology</h3>
+          <p>The Application contains specialized scientific, pharmacological, and clinical references that include sensitive clinical, anatomical, or reproductive health terminology (such as pregnancy safety ratings, contraceptive warnings, or teratogenic risk data). All such content is presented strictly within an objective, educational, and medical reference context. If you find such terminology offensive or unacceptable, your sole remedy is to immediately cease all use of the Application.</p>
+        </article>
+
+        <article class="term" id="e-emergency">
+          <h3><span class="term-letter">E.</span> Emergency Situations — Absolute Prohibition</h3>
+          <p class="warning-copy">DO NOT USE MEDIGUARD AI FOR EMERGENCY MEDICAL SITUATIONS.</p>
+          <p>MediGuard AI is not a real-time triage tool, diagnostic device, or life-saving monitoring system. In the event of any medical emergency, acute adverse drug reaction, or suspected poisoning, <strong>call your local emergency service immediately</strong> or proceed immediately to the nearest hospital emergency department. The app provides the following emergency contacts for supported countries:</p>
+          <div class="emergency-picker">
+            <label for="emergency-country">Choose a supported country</label>
+            <select id="emergency-country" aria-controls="emergency-result">
+              <option value="">Select a country</option>
+            </select>
+          </div>
+          <div class="emergency-result" id="emergency-result" aria-live="polite" hidden>
+            <h4 id="emergency-country-name"></h4>
+            <ul id="emergency-numbers"></ul>
+          </div>
+          <p class="emergency-intro">Emergency numbers and services can vary by location and may change. These contacts are provided for convenience and may not be complete or current. Verify the correct number with official local sources. If your location is not listed, contact your local emergency service directly.</p>
+        </article>
+
+        <article class="term" id="f-agreement">
+          <h3><span class="term-letter">F.</span> Entire Agreement &amp; Severability</h3>
+          <p>These Terms and Conditions and the <strong>MediGuard AI Privacy Policy</strong> constitute the complete, exclusive, and final agreement between you and the creators of MediGuard AI regarding your use of the Application and its content. If any provision of these Terms is deemed invalid, void, or unenforceable by any court of competent jurisdiction, the invalidity of such provision shall not affect the validity of the remaining provisions, which shall remain in full force and effect. No failure or delay by the creators in exercising any right or remedy under these Terms shall operate as a waiver thereof.</p>
+        </article>
+
+        <article class="term" id="g-governing-law">
+          <h3><span class="term-letter">G.</span> Governing Law &amp; Exclusive Jurisdiction</h3>
+          <p>These Terms and Conditions are strictly governed by, construed, and enforced in accordance with the laws of <strong>India</strong>, without giving effect to any principles of conflict of laws. You expressly, irrevocably, and unconditionally agree that <strong>exclusive jurisdiction</strong> for any dispute, claim, action, or proceeding with the creators of MediGuard AI, or in any way relating to your use of the Application, resides solely in the competent courts of <strong>India</strong>. You further agree and expressly consent to the exercise of personal jurisdiction in the courts of India in connection with any such dispute.</p>
+        </article>
+
+        <article class="term" id="h-indemnification">
+          <h3><span class="term-letter">H.</span> Indemnification Obligations</h3>
+          <p>You agree to defend, indemnify, and hold completely harmless the developer organization (<strong>Vita Code</strong>), its team members, officers, directors, employees, agents, licensors, and suppliers from and against any and all claims, actions, demands, damages, liabilities, losses, judgments, costs, and settlements (including, without limitation, reasonable legal and accounting fees) resulting from, or alleged to result from, your violation of these Terms and Conditions or your misuse of the Application.</p>
+        </article>
+
+        <article class="term" id="i-accuracy">
+          <h3><span class="term-letter">I.</span> Information Accuracy &amp; Non-Endorsement</h3>
+          <p>The drug information, alerts, and interaction data provided by MediGuard AI may be incomplete, unverified, out of date, or inaccurate. MediGuard AI does not recommend, warrant, or endorse any specific drugs, tests, physicians, products, procedures, opinions, treatments, or clinical workflows. Always verify all drug information directly with a licensed pharmacist or medical doctor. Any reliance on information provided by MediGuard AI is undertaken <strong>solely and entirely at your own risk.</strong></p>
+        </article>
+
+        <article class="term" id="l-liability">
+          <h3><span class="term-letter">L.</span> Limitation of Liability &amp; Exclusion of Damages</h3>
+          <p>To the maximum extent permitted by applicable law, in no event shall the creators or developers of MediGuard AI be liable for any damages whatsoever—including, without limitation, direct, indirect, incidental, consequential, special, punitive, or exemplary damages, personal injury, wrongful death, lost profits, lost data, or business interruption—resulting from the use of or inability to use the Application or its content. This limitation applies whether based on warranty, contract, tort (including negligence), strict liability, or any other legal theory, and whether or not the creators have been advised of the possibility of such damages. The creators are not liable for any personal injury, including death, caused by your use or misuse of the Application. Remedies under these Terms are exclusive and strictly limited to those expressly provided for herein.</p>
+        </article>
+
+        <article class="term" id="m-medical">
+          <h3><span class="term-letter">M.</span> Medical Advice Disclaimer — Zero Medical Liability</h3>
+          <p class="warning-copy">THE INFORMATION PROVIDED BY MEDIGUARD AI IS STRICTLY FOR INFORMATIONAL AND EDUCATIONAL REFERENCE ONLY AND IS NOT A SUBSTITUTE FOR PROFESSIONAL MEDICAL ADVICE, DIAGNOSIS, OR TREATMENT.</p>
+          <p>MediGuard AI is not a medical device, diagnostic system, or healthcare provider. Always seek the advice of your physician or other qualified health provider with any questions regarding a medical condition or medication regimen. <strong>Never disregard professional medical advice or delay in seeking it because of something you have read on MediGuard AI.</strong></p>
+        </article>
+
+        <article class="term" id="p-privacy">
+          <h3><span class="term-letter">P.</span> Privacy Policy Supremacy &amp; Local Data Storage</h3>
+          <p>Your personal information is handled according to the <strong>MediGuard AI Privacy Policy</strong>. All user profile information (Name, Email, Age, Gender) is stored <strong>100% locally on your device</strong> via <code>localStorage</code> and is never sent to external servers. To the extent there is any conflict or inconsistency between this Agreement and the MediGuard AI Privacy Policy, this Agreement shall strictly govern and control.</p>
+        </article>
+
+        <article class="term" id="s-survival">
+          <h3><span class="term-letter">S.</span> Survival of Strict Provisions</h3>
+          <p>The provisions of these Terms and Conditions which by their nature should survive termination shall survive the expiration or termination of this Agreement for any reason whatsoever, including without limitation: <em>Acceptable Use Liability, Availability &amp; Termination Rights, Governing Law &amp; Jurisdiction, Indemnification, Information Accuracy Disclaimer, Limitation of Liability, Medical Advice Disclaimer, and Warranty Disclaimer.</em></p>
+        </article>
+
+        <article class="term" id="w-warranty">
+          <h3><span class="term-letter">W.</span> Warranty Disclaimer (&ldquo;AS IS&rdquo;)</h3>
+          <p>THE APPLICATION AND ALL CONTENT ARE PROVIDED ON AN <strong>&ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo;</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, THE CREATORS OF MEDIGUARD AI DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, STATUTORY OR OTHERWISE, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, NON-INFRINGEMENT OF THIRD PARTIES&rsquo; RIGHTS, TITLE, ACCURACY, AND FITNESS FOR A PARTICULAR PURPOSE.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© <span id="current-year"></span> <strong>MediGuard AI</strong>. All rights reserved.</span>
+        <span>MediGuard AI is part of <strong>Vita Code</strong>.</span>
+        <span>For informational reference only. Not medical advice.</span>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      const themeButton = document.getElementById("theme-toggle");
+      const moonIcon = document.getElementById("moon-icon");
+      const sunIcon = document.getElementById("sun-icon");
+
+      themeButton.addEventListener("click", () => {
+        const isDark = document.documentElement.dataset.theme !== "dark";
+        document.documentElement.dataset.theme = isDark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = isDark ? "#000000" : "#f8f8f6";
+        themeButton.setAttribute("aria-pressed", String(isDark));
+        themeButton.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
+        themeButton.title = isDark ? "Switch to light theme" : "Switch to dark theme";
+        moonIcon.hidden = isDark;
+        sunIcon.hidden = !isDark;
+      });
+
+      const emergencyCountries = [
+        { name: "India", iso2: "IN", primary: "112", police: "100", ambulance: "108", fire: "101" },
+        { name: "United States", iso2: "US", primary: "911" },
+        { name: "United Kingdom", iso2: "GB", primary: "999" },
+        { name: "Canada", iso2: "CA", primary: "911" },
+        { name: "Australia", iso2: "AU", primary: "000" },
+        { name: "New Zealand", iso2: "NZ", primary: "111" },
+        { name: "South Africa", iso2: "ZA", primary: "10111", police: "10111", ambulance: "10177" },
+        { name: "Kenya", iso2: "KE", primary: "999" },
+        { name: "Nigeria", iso2: "NG", primary: "112" },
+        { name: "Germany", iso2: "DE", primary: "112", police: "110" },
+        { name: "France", iso2: "FR", primary: "112" },
+        { name: "Spain", iso2: "ES", primary: "112" },
+        { name: "Italy", iso2: "IT", primary: "112" },
+        { name: "Japan", iso2: "JP", primary: "119", police: "110" },
+        { name: "China", iso2: "CN", primary: "120", police: "110", fire: "119" },
+        { name: "Brazil", iso2: "BR", primary: "192", police: "190", fire: "193" },
+        { name: "Mexico", iso2: "MX", primary: "911" },
+        { name: "Argentina", iso2: "AR", primary: "107", police: "911", fire: "100" },
+        { name: "Russia", iso2: "RU", primary: "112" },
+        { name: "Saudi Arabia", iso2: "SA", primary: "997" },
+        { name: "United Arab Emirates", iso2: "AE", primary: "999" },
+        { name: "Singapore", iso2: "SG", primary: "995", police: "999" },
+        { name: "Malaysia", iso2: "MY", primary: "999" },
+        { name: "Indonesia", iso2: "ID", primary: "118", police: "110", fire: "113" },
+        { name: "Pakistan", iso2: "PK", primary: "1122", ambulance: "115", fire: "16" },
+        { name: "Bangladesh", iso2: "BD", primary: "999" },
+        { name: "Sri Lanka", iso2: "LK", primary: "119" }
+      ];
+
+      const countrySelect = document.getElementById("emergency-country");
+      const resultPanel = document.getElementById("emergency-result");
+      const countryName = document.getElementById("emergency-country-name");
+      const numberList = document.getElementById("emergency-numbers");
+
+      emergencyCountries.forEach((country) => {
+        const option = document.createElement("option");
+        option.value = country.iso2;
+        option.textContent = country.name;
+        countrySelect.append(option);
+      });
+
+      countrySelect.addEventListener("change", () => {
+        const country = emergencyCountries.find((entry) => entry.iso2 === countrySelect.value);
+        numberList.replaceChildren();
+
+        if (!country) {
+          resultPanel.hidden = true;
+          return;
+        }
+
+        countryName.textContent = country.name;
+        const contacts = [
+          ["Primary contact", country.primary],
+          ["Police", country.police],
+          ["Ambulance", country.ambulance],
+          ["Fire", country.fire]
+        ];
+
+        contacts.forEach(([service, number]) => {
+          if (!number) return;
+          const item = document.createElement("li");
+          const label = document.createElement("strong");
+          label.textContent = `${service}: `;
+          item.append(label, document.createTextNode(number));
+          numberList.append(item);
+        });
+
+        resultPanel.hidden = false;
+      });
+    </script>
+  </body>
+</html>
